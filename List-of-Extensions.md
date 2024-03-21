@@ -69,6 +69,7 @@ If you are having problems accessing the Extensions Manager on Azure Data Studio
 |  SQL Data Inspector               | [Github](https://github.com/ernstc/SqlDataInspector/tags) | [ernstc/sql-data-inspector](https://github.com/ernstc/SqlDataInspector)|This extension makes it easy to inspect data with just a few clicks.|
 |  SSMS Keymap                        | [Github](https://github.com/kevcunnane/ssmskeymap/releases)                                                         | [kevcunnane/ssmskeymap](https://github.com/kevcunnane/ssmskeymap)                                                      |  Ports popular SSMS keyboard shortcuts to Azure Data Studio                                                                 |
 | SQL 4 CDS                           | [Github](https://github.com/MarkMpn/Sql4Cds/releases) | [MarkMpn/Sql4Cds](https://github.com/MarkMpn/Sql4Cds) | Query and modify data in Microsoft Dataverse / Dynamics 365 Sales / CRM instances using standard SQL query syntax |
+| ExtraSqlScriptAs | [Github](https://github.com/pacoweb/extraSqlScriptAs/releases) | [pacoweb/extraSqlScriptAs](https://github.com/pacoweb/extraSqlScriptAs/releases) | This extension adds several missing options to the context menu of the object tree: Script Table as INSERT, Script Table as UPDATE... |
 
 ## Download Steps
 1. Download the appropriate VSIX package from the tables above.
